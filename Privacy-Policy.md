@@ -1,8 +1,8 @@
-Privacy Policy – MoSKito Monitoring App
+# Privacy Policy – MoSKito Monitoring App
 
 Last updated: 2025-01-16
 
-# 🔒 Data Protection and Privacy
+## 🔒 Data Protection and Privacy
 
 Your privacy is important to us. The MoSKito Monitoring App is designed to ensure your data is secure and private.
 
