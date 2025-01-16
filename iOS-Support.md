@@ -12,7 +12,7 @@ Your privacy is our priority.
 MoSKito Monitoring App is a Companion App for the MoSKito Control Project, part of the open-source MoSKito ecosystem
 
 ### Getting Started
-1. You need a running **MoSKito Control **instance to use the app.
+1. You need a running **MoSKito Control** instance to use the app.
 2. Explore these resources to set up your environment:
 
 - [MoSKito-Control GitHub Project](https://github.com/anotheria/moskito-control)
