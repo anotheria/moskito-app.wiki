@@ -21,12 +21,14 @@ docker run -d -p8999:8999 -p8008:8009  -v `pwd`/moskito-control-configuration:/a
 Refer to burgershop documentation for details on the configuration.
 
 ## Entering the systems
-![Simulator Screenshot - iPhone 16 Pro Max - 2025-01-16 at 22 55 10](https://github.com/user-attachments/assets/d3154193-4521-4197-93b1-dd704e3d92c5)
+![Simulator Screenshot - iPhone 16 Pro Max - 2025-01-16 at 23 16 57](https://github.com/user-attachments/assets/ad0a458d-b445-446e-a919-211aaea777ab)
+
 
 When adding a new system you will be asked for a name and an url. The name can be anything you want, the url is the url of your moskito-control server's REST API. Be sure to end it with /api/v2. For example the demo URL is 
 ```
 https://burgershop-control.demo.moskito.org/api/v2
 ```
 
-
+## Troubleshooting 
+If you encounter any problems feel free to open an issue [here on GitHub](https://github.com/anotheria/moskito-app/issues) 
 
